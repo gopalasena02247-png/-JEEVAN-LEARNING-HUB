@@ -1,0 +1,6 @@
+{
+  "name": "Jeevan Learning Hub",
+  "description": "Jeevan Learning Hub is a premium, secure educational platform offering featured and popular courses, video lessons, notes downloads, local study timers, structured quizzes, daily learning goals, achievements, and comprehensive progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
